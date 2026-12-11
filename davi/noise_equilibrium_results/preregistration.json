@@ -1,0 +1,47 @@
+{
+  "branching": {
+    "2x2x2": [
+      2,
+      3,
+      4,
+      6,
+      9
+    ],
+    "8-puzzle": [
+      2,
+      3,
+      4
+    ]
+  },
+  "convergence_gate": "record non-convergence at 1,000 iterations as divergence; any divergent primary hard-min cell falsifies the domain theory",
+  "coverage": "for every primary sigma, held-out five-seed mean must lie inside the calibration-derived 95% prediction interval",
+  "domains": {
+    "2x2x2": "all 3,674,160 states in the fixed-DBL-corner U/R/F quotient",
+    "8-puzzle": "all 181,440 reachable states"
+  },
+  "equilibrium": "distance-shell projected Bellman iteration, damping 0.5, tolerance 1e-4, maximum 1,000 iterations",
+  "falsification": "reject for a domain if monotonicity or coverage fails; no post-hoc exemptions",
+  "matched_compute": "two independently trained prediction passes and two Gaussian-noise arrays are allocated per child; operators may ignore an allocation",
+  "monotonicity": "held-out mean plateau must be weakly non-increasing at every adjacent sigma step",
+  "noise_sigmas": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "operators": [
+    "hard-min",
+    "cross-fitted",
+    "ensemble",
+    "bias-corrected",
+    "soft-min"
+  ],
+  "plateau": "mean converged projected value over the two deepest exact-distance shells",
+  "primary_cells": "hard-min at maximum effective branching factor in each domain",
+  "seeds_per_sigma": 5,
+  "softmin_temperature": "tau=max(0.10,sigma), normalized log-mean-exp",
+  "state_split": "distance-stratified, fixed RNG; disjoint calibration and held-out parents",
+  "value_constraint": "match the training pipeline by clamping every noisy child estimate at zero before backup",
+  "version": "1.4"
+}

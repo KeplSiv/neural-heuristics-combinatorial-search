@@ -1,0 +1,4797 @@
+{
+  "elapsed_seconds": 288.1352472305298,
+  "enumeration": {
+    "2x2x2": {
+      "diameter": 11,
+      "states": 3674160
+    },
+    "8-puzzle": {
+      "diameter": 31,
+      "states": 181440
+    }
+  },
+  "heldout": {
+    "2x2x2": {
+      "2": {
+        "cells": {
+          "0.25|bias-corrected": {
+            "converged": [
+              true,
+              false,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 10.499888038635254,
+            "predicted_height": 10.561736679077148,
+            "prediction_interval_95": [
+              10.147548912896355,
+              10.975924445257942
+            ],
+            "seed_heights": [
+              10.480964660644531,
+              9.910531997680664,
+              10.84953784942627,
+              10.501626968383789,
+              10.756778717041016
+            ]
+          },
+          "0.25|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 43.15230712890625,
+            "predicted_height": 43.189883422851565,
+            "prediction_interval_95": [
+              42.94401040449871,
+              43.43575644120442
+            ],
+            "seed_heights": [
+              43.167762756347656,
+              43.08617401123047,
+              42.94841003417969,
+              43.2989501953125,
+              43.26023864746094
+            ]
+          },
+          "0.25|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 42.929508972167966,
+            "predicted_height": 43.00772705078125,
+            "prediction_interval_95": [
+              42.82164972348461,
+              43.193804378077886
+            ],
+            "seed_heights": [
+              42.90770721435547,
+              42.87974548339844,
+              42.9014778137207,
+              43.000244140625,
+              42.958370208740234
+            ]
+          },
+          "0.25|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 42.88014297485351,
+            "predicted_height": 42.99552230834961,
+            "prediction_interval_95": [
+              42.67720775246532,
+              43.31383686423389
+            ],
+            "seed_heights": [
+              42.83353042602539,
+              42.859901428222656,
+              43.01952362060547,
+              42.86598205566406,
+              42.82177734375
+            ]
+          },
+          "0.25|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 44.677513885498044,
+            "predicted_height": 44.77600936889648,
+            "prediction_interval_95": [
+              44.45411058767811,
+              45.097908150114854
+            ],
+            "seed_heights": [
+              44.63046646118164,
+              44.655128479003906,
+              44.81849670410156,
+              44.6647834777832,
+              44.61869430541992
+            ]
+          },
+          "0.5|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 10.579817008972167,
+            "predicted_height": 10.709229660034179,
+            "prediction_interval_95": [
+              9.962663431792441,
+              11.455795888275917
+            ],
+            "seed_heights": [
+              10.527008056640625,
+              9.820286750793457,
+              11.087629318237305,
+              10.552412033081055,
+              10.911748886108398
+            ]
+          },
+          "0.5|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              false,
+              true,
+              false
+            ],
+            "covered": true,
+            "observed_height": 43.36370315551758,
+            "predicted_height": 43.39921264648437,
+            "prediction_interval_95": [
+              42.92201082958555,
+              43.87641446338319
+            ],
+            "seed_heights": [
+              43.384437561035156,
+              43.21772384643555,
+              42.96985626220703,
+              43.649322509765625,
+              43.59717559814453
+            ]
+          },
+          "0.5|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 42.74110107421875,
+            "predicted_height": 42.87461776733399,
+            "prediction_interval_95": [
+              42.503044238384334,
+              43.24619129628364
+            ],
+            "seed_heights": [
+              42.69870376586914,
+              42.63657760620117,
+              42.68843078613281,
+              42.879974365234375,
+              42.80181884765625
+            ]
+          },
+          "0.5|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 42.504173278808594,
+            "predicted_height": 42.723296356201175,
+            "prediction_interval_95": [
+              42.087190073791476,
+              43.359402638610874
+            ],
+            "seed_heights": [
+              42.396583557128906,
+              42.46136474609375,
+              42.791446685791016,
+              42.47999572753906,
+              42.391475677490234
+            ]
+          },
+          "0.5|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 46.008802032470705,
+            "predicted_height": 46.20032501220703,
+            "prediction_interval_95": [
+              45.55622425801436,
+              46.8444257663997
+            ],
+            "seed_heights": [
+              45.909488677978516,
+              45.958946228027344,
+              46.299720764160156,
+              45.98802185058594,
+              45.88783264160156
+            ]
+          },
+          "0|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": false,
+            "observed_height": 9.865843772888184,
+            "predicted_height": 10.5,
+            "prediction_interval_95": [
+              10.47135806504457,
+              10.52864193495543
+            ],
+            "seed_heights": [
+              9.865843772888184,
+              9.865843772888184,
+              9.865843772888184,
+              9.865843772888184,
+              9.865843772888184
+            ]
+          },
+          "0|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 42.99938201904297,
+            "predicted_height": 43.03675079345703,
+            "prediction_interval_95": [
+              43.01309862860235,
+              43.06040295831171
+            ],
+            "seed_heights": [
+              42.99938201904297,
+              42.99938201904297,
+              42.99938201904297,
+              42.99938201904297,
+              42.99938201904297
+            ]
+          },
+          "0|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 43.01332092285156,
+            "predicted_height": 43.041595458984375,
+            "prediction_interval_95": [
+              43.0179886180708,
+              43.06520229989795
+            ],
+            "seed_heights": [
+              43.01332092285156,
+              43.01332092285156,
+              43.01332092285156,
+              43.01332092285156,
+              43.01332092285156
+            ]
+          },
+          "0|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 43.069114685058594,
+            "predicted_height": 43.085567474365234,
+            "prediction_interval_95": [
+              43.06175254520117,
+              43.109382403529295
+            ],
+            "seed_heights": [
+              43.069114685058594,
+              43.069114685058594,
+              43.069114685058594,
+              43.069114685058594,
+              43.069114685058594
+            ]
+          },
+          "0|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 43.79975891113281,
+            "predicted_height": 43.80961227416992,
+            "prediction_interval_95": [
+              43.78829985016007,
+              43.83092469817977
+            ],
+            "seed_heights": [
+              43.79975891113281,
+              43.79975891113281,
+              43.79975891113281,
+              43.79975891113281,
+              43.79975891113281
+            ]
+          },
+          "1|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 10.67480411529541,
+            "predicted_height": 10.991764259338378,
+            "prediction_interval_95": [
+              9.689336390275662,
+              12.294192128401095
+            ],
+            "seed_heights": [
+              10.629304885864258,
+              9.368762969970703,
+              11.573568344116211,
+              10.593348503112793,
+              11.209035873413086
+            ]
+          },
+          "1|cross-fitted": {
+            "converged": [
+              true,
+              false,
+              true,
+              true,
+              false
+            ],
+            "covered": true,
+            "observed_height": 43.83264694213867,
+            "predicted_height": 43.86482696533203,
+            "prediction_interval_95": [
+              42.94765423352288,
+              44.781999697141174
+            ],
+            "seed_heights": [
+              43.847572326660156,
+              43.554100036621094,
+              43.011940002441406,
+              44.43265151977539,
+              44.31697082519531
+            ]
+          },
+          "1|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 42.158138275146484,
+            "predicted_height": 42.41154098510742,
+            "prediction_interval_95": [
+              41.654532919381374,
+              43.16854905083347
+            ],
+            "seed_heights": [
+              42.077064514160156,
+              41.94081115722656,
+              42.0584602355957,
+              42.44105529785156,
+              42.27330017089844
+            ]
+          },
+          "1|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 41.35763320922852,
+            "predicted_height": 41.799573516845705,
+            "prediction_interval_95": [
+              40.52465306205989,
+              43.07449397163152
+            ],
+            "seed_heights": [
+              41.10016632080078,
+              41.247833251953125,
+              41.95830535888672,
+              41.34767532348633,
+              41.134185791015625
+            ]
+          },
+          "1|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 48.32814025878906,
+            "predicted_height": 48.716287994384764,
+            "prediction_interval_95": [
+              47.42262014847555,
+              50.009955840293976
+            ],
+            "seed_heights": [
+              48.111515045166016,
+              48.21565628051758,
+              48.92424011230469,
+              48.305946350097656,
+              48.083343505859375
+            ]
+          },
+          "2|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 10.839891242980958,
+            "predicted_height": 11.523768615722656,
+            "prediction_interval_95": [
+              9.051161486518339,
+              13.996375744926972
+            ],
+            "seed_heights": [
+              10.817959785461426,
+              8.367511749267578,
+              12.555931091308594,
+              10.667410850524902,
+              11.790642738342285
+            ]
+          },
+          "2|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 45.06462707519531,
+            "predicted_height": 45.10808486938477,
+            "prediction_interval_95": [
+              43.174662588237744,
+              47.04150715053179
+            ],
+            "seed_heights": [
+              45.02993392944336,
+              44.59284210205078,
+              43.44609832763672,
+              46.21500015258789,
+              46.03926086425781
+            ]
+          },
+          "2|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 40.142024230957034,
+            "predicted_height": 40.7081657409668,
+            "prediction_interval_95": [
+              39.10668591603402,
+              42.30964556589958
+            ],
+            "seed_heights": [
+              40.05964660644531,
+              39.624794006347656,
+              39.995933532714844,
+              40.717323303222656,
+              40.31242370605469
+            ]
+          },
+          "2|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 36.95772247314453,
+            "predicted_height": 37.97733764648437,
+            "prediction_interval_95": [
+              35.25279364673613,
+              40.701881646232614
+            ],
+            "seed_heights": [
+              36.178321838378906,
+              36.63128662109375,
+              38.18157958984375,
+              37.18634033203125,
+              36.611083984375
+            ]
+          },
+          "2|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 51.89979705810547,
+            "predicted_height": 52.69081497192383,
+            "prediction_interval_95": [
+              50.0778165156034,
+              55.303813428244254
+            ],
+            "seed_heights": [
+              51.43138885498047,
+              51.64217758178711,
+              53.082908630371094,
+              51.9273796081543,
+              51.415130615234375
+            ]
+          }
+        },
+        "errors": {
+          "cross_model_error_correlation": 0.9979912108108835,
+          "mean_optimal_children": 1.180367118914605,
+          "n_children": 20048,
+          "n_parents": 10024,
+          "prediction_error_A_mean": 1.579180121421814,
+          "prediction_error_A_sd": 2.042170286178589,
+          "prediction_error_B_mean": 1.572948932647705,
+          "prediction_error_B_sd": 2.041346549987793,
+          "true_child_variation_sd": 0.8155847787857056
+        }
+      },
+      "3": {
+        "cells": {
+          "0.25|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "covered": true,
+            "observed_height": 9.742363929748535,
+            "predicted_height": 10.095385551452637,
+            "prediction_interval_95": [
+              8.032859924473737,
+              12.157911178431537
+            ],
+            "seed_heights": [
+              8.866987228393555,
+              9.71358871459961,
+              8.797372817993164,
+              10.639796257019043,
+              10.694074630737305
+            ]
+          },
+          "0.25|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 42.339210510253906,
+            "predicted_height": 42.54701461791992,
+            "prediction_interval_95": [
+              42.26260164662436,
+              42.83142758921548
+            ],
+            "seed_heights": [
+              42.39537811279297,
+              42.5235595703125,
+              42.10198974609375,
+              42.48530578613281,
+              42.1898193359375
+            ]
+          },
+          "0.25|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 41.780357360839844,
+            "predicted_height": 41.98597793579101,
+            "prediction_interval_95": [
+              41.76144054479835,
+              42.21051532678368
+            ],
+            "seed_heights": [
+              41.80119323730469,
+              41.81471252441406,
+              41.64960479736328,
+              41.95038604736328,
+              41.685890197753906
+            ]
+          },
+          "0.25|hard-min": {
+            "converged": [
+              false,
+              true,
+              true,
+              true,
+              false
+            ],
+            "covered": true,
+            "observed_height": 41.59006881713867,
+            "predicted_height": 41.78952407836914,
+            "prediction_interval_95": [
+              41.47695602853428,
+              42.102092128204
+            ],
+            "seed_heights": [
+              41.60356521606445,
+              41.48393630981445,
+              41.54396057128906,
+              41.788665771484375,
+              41.530216217041016
+            ]
+          },
+          "0.25|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 45.24924240112305,
+            "predicted_height": 45.24558334350586,
+            "prediction_interval_95": [
+              45.030464636019104,
+              45.46070205099261
+            ],
+            "seed_heights": [
+              45.28863525390625,
+              45.108280181884766,
+              45.180206298828125,
+              45.42700958251953,
+              45.24208068847656
+            ]
+          },
+          "0.5|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "covered": true,
+            "observed_height": 8.521069145202636,
+            "predicted_height": 9.726531028747559,
+            "prediction_interval_95": [
+              5.723187495771061,
+              13.729874561724056
+            ],
+            "seed_heights": [
+              6.356042385101318,
+              8.498971939086914,
+              6.077303409576416,
+              10.835968017578125,
+              10.83705997467041
+            ]
+          },
+          "0.5|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 42.936283874511716,
+            "predicted_height": 43.10782318115234,
+            "prediction_interval_95": [
+              42.63980398047823,
+              43.575842381826455
+            ],
+            "seed_heights": [
+              43.021881103515625,
+              43.272850036621094,
+              42.508583068847656,
+              43.19952392578125,
+              42.67858123779297
+            ]
+          },
+          "0.5|ensemble": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": false,
+            "observed_height": 28.332593154907226,
+            "predicted_height": 41.21820220947266,
+            "prediction_interval_95": [
+              40.120691879094686,
+              42.31571253985063
+            ],
+            "seed_heights": [
+              28.459190368652344,
+              33.13962936401367,
+              25.082611083984375,
+              30.056407928466797,
+              24.925127029418945
+            ]
+          },
+          "0.5|hard-min": {
+            "converged": [
+              true,
+              false,
+              false,
+              false,
+              true
+            ],
+            "covered": true,
+            "observed_height": 3.384144735336304,
+            "predicted_height": 18.672915649414062,
+            "prediction_interval_95": [
+              -0.481948036177549,
+              37.82777933500567
+            ],
+            "seed_heights": [
+              1.673499584197998,
+              7.171263217926025,
+              2.674673080444336,
+              3.7334327697753906,
+              1.6678550243377686
+            ]
+          },
+          "0.5|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 47.41378402709961,
+            "predicted_height": 47.380899810791014,
+            "prediction_interval_95": [
+              46.969427015749794,
+              47.792372605832234
+            ],
+            "seed_heights": [
+              47.50150680541992,
+              47.13066864013672,
+              47.272544860839844,
+              47.75727844238281,
+              47.40692138671875
+            ]
+          },
+          "0|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 10.498235702514648,
+            "predicted_height": 10.5,
+            "prediction_interval_95": [
+              10.471404998232437,
+              10.528595001767563
+            ],
+            "seed_heights": [
+              10.498235702514648,
+              10.498235702514648,
+              10.498235702514648,
+              10.498235702514648,
+              10.498235702514648
+            ]
+          },
+          "0|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 42.22278594970703,
+            "predicted_height": 42.402164459228516,
+            "prediction_interval_95": [
+              42.36623860576511,
+              42.43809031269192
+            ],
+            "seed_heights": [
+              42.22278594970703,
+              42.22278594970703,
+              42.22278594970703,
+              42.22278594970703,
+              42.22278594970703
+            ]
+          },
+          "0|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 42.135169982910156,
+            "predicted_height": 42.290771484375,
+            "prediction_interval_95": [
+              42.253988115457176,
+              42.327554853292824
+            ],
+            "seed_heights": [
+              42.135169982910156,
+              42.135169982910156,
+              42.135169982910156,
+              42.135169982910156,
+              42.135169982910156
+            ]
+          },
+          "0|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 42.176937103271484,
+            "predicted_height": 42.29942321777344,
+            "prediction_interval_95": [
+              42.26229823816274,
+              42.33654819738413
+            ],
+            "seed_heights": [
+              42.176937103271484,
+              42.176937103271484,
+              42.176937103271484,
+              42.176937103271484,
+              42.176937103271484
+            ]
+          },
+          "0|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 43.701942443847656,
+            "predicted_height": 43.74617004394531,
+            "prediction_interval_95": [
+              43.715040625781675,
+              43.77729946210895
+            ],
+            "seed_heights": [
+              43.701942443847656,
+              43.701942443847656,
+              43.701942443847656,
+              43.701942443847656,
+              43.701942443847656
+            ]
+          },
+          "1|bias-corrected": {
+            "converged": [
+              true,
+              false,
+              true,
+              false,
+              true
+            ],
+            "covered": true,
+            "observed_height": 7.125452661514283,
+            "predicted_height": 8.860221862792969,
+            "prediction_interval_95": [
+              0.6037568825371888,
+              17.116686843048747
+            ],
+            "seed_heights": [
+              3.8447000980377197,
+              5.888821601867676,
+              3.7845945358276367,
+              11.08041763305664,
+              11.028729438781738
+            ]
+          },
+          "1|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 43.58312454223633,
+            "predicted_height": 43.765767669677736,
+            "prediction_interval_95": [
+              42.80176393179303,
+              44.72977140756244
+            ],
+            "seed_heights": [
+              43.63055419921875,
+              44.15182876586914,
+              42.992706298828125,
+              44.03717803955078,
+              43.103355407714844
+            ]
+          },
+          "1|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.7120682716369628,
+            "predicted_height": 1.8399569272994996,
+            "prediction_interval_95": [
+              1.6929664639613717,
+              1.9869473906376274
+            ],
+            "seed_heights": [
+              1.7375164031982422,
+              1.760988473892212,
+              1.6354440450668335,
+              1.730222225189209,
+              1.6961702108383179
+            ]
+          },
+          "1|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.2608377456665039,
+            "predicted_height": 1.2863803863525392,
+            "prediction_interval_95": [
+              1.1940495930983173,
+              1.378711179606761
+            ],
+            "seed_heights": [
+              1.2577409744262695,
+              1.2733802795410156,
+              1.2443082332611084,
+              1.2720015048980713,
+              1.2567577362060547
+            ]
+          },
+          "1|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 51.08389434814453,
+            "predicted_height": 51.023442077636716,
+            "prediction_interval_95": [
+              50.18861771791853,
+              51.8582664373549
+            ],
+            "seed_heights": [
+              51.24945831298828,
+              50.52827453613281,
+              50.79438400268555,
+              51.76844787597656,
+              51.07890701293945
+            ]
+          },
+          "2|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 8.218908977508544,
+            "predicted_height": 9.149697399139404,
+            "prediction_interval_95": [
+              0.71036531047959,
+              17.589029487799216
+            ],
+            "seed_heights": [
+              5.878033638000488,
+              6.600679874420166,
+              5.7489728927612305,
+              11.534491539001465,
+              11.332366943359375
+            ]
+          },
+          "2|cross-fitted": {
+            "converged": [
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 45.10647964477539,
+            "predicted_height": 45.52135696411133,
+            "prediction_interval_95": [
+              43.631384019673455,
+              47.4113299085492
+            ],
+            "seed_heights": [
+              45.11308288574219,
+              46.23960876464844,
+              43.983680725097656,
+              45.99736022949219,
+              44.198665618896484
+            ]
+          },
+          "2|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.5772662878036499,
+            "predicted_height": 1.5868903398513794,
+            "prediction_interval_95": [
+              1.5166109019378597,
+              1.657169777764899
+            ],
+            "seed_heights": [
+              1.6035491228103638,
+              1.586325764656067,
+              1.5318816900253296,
+              1.582367181777954,
+              1.5822076797485352
+            ]
+          },
+          "2|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1719026803970336,
+            "predicted_height": 1.174768877029419,
+            "prediction_interval_95": [
+              1.1311852295779465,
+              1.2183525244808913
+            ],
+            "seed_heights": [
+              1.1834182739257812,
+              1.1678518056869507,
+              1.1602978706359863,
+              1.1762737035751343,
+              1.171671748161316
+            ]
+          },
+          "2|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 56.454724884033205,
+            "predicted_height": 56.39120178222656,
+            "prediction_interval_95": [
+              54.53680332703437,
+              58.24560023741875
+            ],
+            "seed_heights": [
+              56.67729187011719,
+              55.427459716796875,
+              55.822059631347656,
+              57.881080627441406,
+              56.46573257446289
+            ]
+          }
+        },
+        "errors": {
+          "cross_model_error_correlation": 0.997871000938695,
+          "mean_optimal_children": 1.3632282521947325,
+          "n_children": 30072,
+          "n_parents": 10024,
+          "prediction_error_A_mean": 1.3689528703689575,
+          "prediction_error_A_sd": 1.9704159498214722,
+          "prediction_error_B_mean": 1.3631784915924072,
+          "prediction_error_B_sd": 1.9691715240478516,
+          "true_child_variation_sd": 0.8476629853248596
+        }
+      },
+      "4": {
+        "cells": {
+          "0.25|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 9.302828788757324,
+            "predicted_height": 9.135781574249268,
+            "prediction_interval_95": [
+              3.657149624586814,
+              14.614413523911722
+            ],
+            "seed_heights": [
+              8.83207893371582,
+              9.67949104309082,
+              7.938416481018066,
+              10.3789644241333,
+              9.685193061828613
+            ]
+          },
+          "0.25|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 1.3720001697540283,
+            "predicted_height": 1.335739827156067,
+            "prediction_interval_95": [
+              1.3032999035846808,
+              1.3681797507274531
+            ],
+            "seed_heights": [
+              1.336276650428772,
+              1.4309029579162598,
+              1.3373457193374634,
+              1.3914835453033447,
+              1.3639919757843018
+            ]
+          },
+          "0.25|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1388866901397705,
+            "predicted_height": 1.12973051071167,
+            "prediction_interval_95": [
+              1.1080079774991205,
+              1.1514530439242194
+            ],
+            "seed_heights": [
+              1.134751319885254,
+              1.1372756958007812,
+              1.143317461013794,
+              1.1420819759368896,
+              1.1370069980621338
+            ]
+          },
+          "0.25|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.113375449180603,
+            "predicted_height": 1.1052755117416382,
+            "prediction_interval_95": [
+              1.0855254620293007,
+              1.1250255614539757
+            ],
+            "seed_heights": [
+              1.110677719116211,
+              1.1086076498031616,
+              1.1181988716125488,
+              1.1169824600219727,
+              1.112410545349121
+            ]
+          },
+          "0.25|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 45.43675918579102,
+            "predicted_height": 45.45265884399414,
+            "prediction_interval_95": [
+              45.12143248188097,
+              45.783885206107314
+            ],
+            "seed_heights": [
+              45.52696990966797,
+              45.48664855957031,
+              45.468299865722656,
+              45.36151885986328,
+              45.34035873413086
+            ]
+          },
+          "0.5|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 7.6253996849060055,
+            "predicted_height": 7.904047203063965,
+            "prediction_interval_95": [
+              -3.6732788468541395,
+              19.48137325298207
+            ],
+            "seed_heights": [
+              6.00100564956665,
+              8.540942192077637,
+              5.346500396728516,
+              9.621612548828125,
+              8.616937637329102
+            ]
+          },
+          "0.5|cross-fitted": {
+            "converged": [
+              true,
+              false,
+              true,
+              false,
+              false
+            ],
+            "covered": false,
+            "observed_height": 5.004395484924316,
+            "predicted_height": 1.8624001502990724,
+            "prediction_interval_95": [
+              1.6807188726234452,
+              2.0440814279746995
+            ],
+            "seed_heights": [
+              1.8407628536224365,
+              11.462406158447266,
+              1.7674643993377686,
+              6.111620903015137,
+              3.8397231101989746
+            ]
+          },
+          "0.5|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1601457595825195,
+            "predicted_height": 1.1550174236297608,
+            "prediction_interval_95": [
+              1.1331238628667855,
+              1.1769109843927361
+            ],
+            "seed_heights": [
+              1.1516072750091553,
+              1.1579699516296387,
+              1.1698497533798218,
+              1.166429042816162,
+              1.1548727750778198
+            ]
+          },
+          "0.5|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1003161907196044,
+            "predicted_height": 1.096461248397827,
+            "prediction_interval_95": [
+              1.076644708645438,
+              1.1162777881502162
+            ],
+            "seed_heights": [
+              1.0968945026397705,
+              1.0932295322418213,
+              1.1071910858154297,
+              1.107175350189209,
+              1.097090482711792
+            ]
+          },
+          "0.5|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 48.27287673950195,
+            "predicted_height": 48.38253555297852,
+            "prediction_interval_95": [
+              47.68094625819127,
+              49.084124847765764
+            ],
+            "seed_heights": [
+              48.43937683105469,
+              48.425777435302734,
+              48.24786376953125,
+              48.118934631347656,
+              48.13243103027344
+            ]
+          },
+          "0|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 10.691461563110352,
+            "predicted_height": 10.5,
+            "prediction_interval_95": [
+              10.471434456628865,
+              10.528565543371135
+            ],
+            "seed_heights": [
+              10.691461563110352,
+              10.691461563110352,
+              10.691461563110352,
+              10.691461563110352,
+              10.691461563110352
+            ]
+          },
+          "0|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1730587482452393,
+            "predicted_height": 1.1542718410491943,
+            "prediction_interval_95": [
+              1.128752903190593,
+              1.1797907789077957
+            ],
+            "seed_heights": [
+              1.1730587482452393,
+              1.1730587482452393,
+              1.1730587482452393,
+              1.1730587482452393,
+              1.1730587482452393
+            ]
+          },
+          "0|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1242834329605103,
+            "predicted_height": 1.1146934032440186,
+            "prediction_interval_95": [
+              1.0911036612267888,
+              1.1382831452612483
+            ],
+            "seed_heights": [
+              1.1242834329605103,
+              1.1242834329605103,
+              1.1242834329605103,
+              1.1242834329605103,
+              1.1242834329605103
+            ]
+          },
+          "0|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1182752847671509,
+            "predicted_height": 1.1102920770645142,
+            "prediction_interval_95": [
+              1.08721390748792,
+              1.1333702466411084
+            ],
+            "seed_heights": [
+              1.1182752847671509,
+              1.1182752847671509,
+              1.1182752847671509,
+              1.1182752847671509,
+              1.1182752847671509
+            ]
+          },
+          "0|soft-min": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": false,
+            "observed_height": 28.199506759643555,
+            "predicted_height": 21.057971954345703,
+            "prediction_interval_95": [
+              21.01450603671515,
+              21.101437871976255
+            ],
+            "seed_heights": [
+              28.199506759643555,
+              28.199506759643555,
+              28.199506759643555,
+              28.199506759643555,
+              28.199506759643555
+            ]
+          },
+          "1|bias-corrected": {
+            "converged": [
+              true,
+              false,
+              true,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 5.788992404937744,
+            "predicted_height": 7.852958917617798,
+            "prediction_interval_95": [
+              -6.809133388379902,
+              22.515051223615497
+            ],
+            "seed_heights": [
+              4.0459771156311035,
+              6.561069488525391,
+              3.946341037750244,
+              7.988199710845947,
+              6.403374671936035
+            ]
+          },
+          "1|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "covered": true,
+            "observed_height": 43.73150482177734,
+            "predicted_height": 43.90305862426758,
+            "prediction_interval_95": [
+              42.57733265848135,
+              45.228784590053806
+            ],
+            "seed_heights": [
+              43.9756965637207,
+              43.66073989868164,
+              43.46473693847656,
+              43.730735778808594,
+              43.82561492919922
+            ]
+          },
+          "1|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1872488975524902,
+            "predicted_height": 1.1907194137573243,
+            "prediction_interval_95": [
+              1.160223292901627,
+              1.2212155346130216
+            ],
+            "seed_heights": [
+              1.1732919216156006,
+              1.1916531324386597,
+              1.2005648612976074,
+              1.1978386640548706,
+              1.172895908355713
+            ]
+          },
+          "1|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0568650722503663,
+            "predicted_height": 1.059736466407776,
+            "prediction_interval_95": [
+              1.0444981396556603,
+              1.0749747931598916
+            ],
+            "seed_heights": [
+              1.055436611175537,
+              1.0525052547454834,
+              1.059543490409851,
+              1.0661245584487915,
+              1.050715446472168
+            ]
+          },
+          "1|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 52.830369567871095,
+            "predicted_height": 53.07314605712891,
+            "prediction_interval_95": [
+              51.70939475965692,
+              54.4368973546009
+            ],
+            "seed_heights": [
+              53.13196563720703,
+              53.17155456542969,
+              52.753883361816406,
+              52.52935791015625,
+              52.565086364746094
+            ]
+          },
+          "2|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              false,
+              true
+            ],
+            "covered": true,
+            "observed_height": 6.574758529663086,
+            "predicted_height": 10.03225498199463,
+            "prediction_interval_95": [
+              -6.124232276661775,
+              26.188742240651035
+            ],
+            "seed_heights": [
+              6.2714338302612305,
+              7.007510662078857,
+              6.0951080322265625,
+              6.922142505645752,
+              6.577597618103027
+            ]
+          },
+          "2|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              false,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 45.98223114013672,
+            "predicted_height": 46.36276626586914,
+            "prediction_interval_95": [
+              43.81457534786682,
+              48.91095718387146
+            ],
+            "seed_heights": [
+              46.541908264160156,
+              46.00458526611328,
+              45.51542663574219,
+              45.76690673828125,
+              46.08232879638672
+            ]
+          },
+          "2|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.2268412351608275,
+            "predicted_height": 1.2292730331420898,
+            "prediction_interval_95": [
+              1.1942775198189934,
+              1.2642685464651862
+            ],
+            "seed_heights": [
+              1.2162983417510986,
+              1.2270941734313965,
+              1.242271900177002,
+              1.2388356924057007,
+              1.2097060680389404
+            ]
+          },
+          "2|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0503341436386109,
+            "predicted_height": 1.0529797792434692,
+            "prediction_interval_95": [
+              1.0338672084552236,
+              1.0720923500317148
+            ],
+            "seed_heights": [
+              1.0552676916122437,
+              1.0400279760360718,
+              1.0562825202941895,
+              1.0592516660690308,
+              1.0408408641815186
+            ]
+          },
+          "2|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 58.82641448974609,
+            "predicted_height": 59.234458923339844,
+            "prediction_interval_95": [
+              56.719185154018106,
+              61.74973269266158
+            ],
+            "seed_heights": [
+              59.194915771484375,
+              59.67420196533203,
+              58.73478698730469,
+              58.320068359375,
+              58.208099365234375
+            ]
+          }
+        },
+        "errors": {
+          "cross_model_error_correlation": 0.9977666890910134,
+          "mean_optimal_children": 1.5466879489225858,
+          "n_children": 40096,
+          "n_parents": 10024,
+          "prediction_error_A_mean": 1.2647424936294556,
+          "prediction_error_A_sd": 1.9238020181655884,
+          "prediction_error_B_mean": 1.2592995166778564,
+          "prediction_error_B_sd": 1.9227240085601807,
+          "true_child_variation_sd": 0.8433197736740112
+        }
+      },
+      "6": {
+        "cells": {
+          "0.25|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 9.644984817504882,
+            "predicted_height": 9.096918106079102,
+            "prediction_interval_95": [
+              2.705742268540747,
+              15.488093943617457
+            ],
+            "seed_heights": [
+              11.47520637512207,
+              9.545052528381348,
+              9.649934768676758,
+              9.080770492553711,
+              8.473959922790527
+            ]
+          },
+          "0.25|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0709073305130006,
+            "predicted_height": 1.0742187976837159,
+            "prediction_interval_95": [
+              1.0588023987948232,
+              1.0896351965726085
+            ],
+            "seed_heights": [
+              1.0720367431640625,
+              1.0679320096969604,
+              1.0694077014923096,
+              1.0754488706588745,
+              1.0697113275527954
+            ]
+          },
+          "0.25|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0237925052642822,
+            "predicted_height": 1.024841570854187,
+            "prediction_interval_95": [
+              1.01639852818275,
+              1.033284613525624
+            ],
+            "seed_heights": [
+              1.0237853527069092,
+              1.0235613584518433,
+              1.0237985849380493,
+              1.0236403942108154,
+              1.024176836013794
+            ]
+          },
+          "0.25|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0201052188873292,
+            "predicted_height": 1.0204143047332763,
+            "prediction_interval_95": [
+              1.0130366771317976,
+              1.027791932334755
+            ],
+            "seed_heights": [
+              1.0202953815460205,
+              1.0200377702713013,
+              1.021331548690796,
+              1.0197296142578125,
+              1.0191317796707153
+            ]
+          },
+          "0.25|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.4068127155303956,
+            "predicted_height": 1.4041544437408446,
+            "prediction_interval_95": [
+              1.3293245083781131,
+              1.4789843791035762
+            ],
+            "seed_heights": [
+              1.4226502180099487,
+              1.4383244514465332,
+              1.4116146564483643,
+              1.3766124248504639,
+              1.3848618268966675
+            ]
+          },
+          "0.5|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 8.57135066986084,
+            "predicted_height": 7.401191139221192,
+            "prediction_interval_95": [
+              -4.142754347781896,
+              18.94513662622428
+            ],
+            "seed_heights": [
+              11.880962371826172,
+              7.946934700012207,
+              8.496912002563477,
+              7.250458717346191,
+              7.281485557556152
+            ]
+          },
+          "0.5|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.258722972869873,
+            "predicted_height": 1.266285514831543,
+            "prediction_interval_95": [
+              1.2040732171062496,
+              1.3284978125568365
+            ],
+            "seed_heights": [
+              1.2464227676391602,
+              1.2627636194229126,
+              1.2378679513931274,
+              1.2841603755950928,
+              1.2624001502990723
+            ]
+          },
+          "0.5|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0340444087982177,
+            "predicted_height": 1.0336582660675049,
+            "prediction_interval_95": [
+              1.0249607706300985,
+              1.0423557615049113
+            ],
+            "seed_heights": [
+              1.0342695713043213,
+              1.0340454578399658,
+              1.0338068008422852,
+              1.0336785316467285,
+              1.034421682357788
+            ]
+          },
+          "0.5|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0176078081130981,
+            "predicted_height": 1.0165926218032837,
+            "prediction_interval_95": [
+              1.0094011065272388,
+              1.0237841370793286
+            ],
+            "seed_heights": [
+              1.0189403295516968,
+              1.018282413482666,
+              1.018173098564148,
+              1.0170996189117432,
+              1.0155435800552368
+            ]
+          },
+          "0.5|soft-min": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 44.77699279785156,
+            "predicted_height": 42.241492462158206,
+            "prediction_interval_95": [
+              25.35996751324988,
+              59.12301741106653
+            ],
+            "seed_heights": [
+              48.82585144042969,
+              48.87327194213867,
+              45.39051818847656,
+              40.729305267333984,
+              40.066017150878906
+            ]
+          },
+          "0|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 10.504596710205078,
+            "predicted_height": 10.5,
+            "prediction_interval_95": [
+              10.471469671243767,
+              10.528530328756233
+            ],
+            "seed_heights": [
+              10.504596710205078,
+              10.504596710205078,
+              10.504596710205078,
+              10.504596710205078,
+              10.504596710205078
+            ]
+          },
+          "0|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0283235311508179,
+            "predicted_height": 1.0303022861480713,
+            "prediction_interval_95": [
+              1.0190605603652914,
+              1.0415440119308512
+            ],
+            "seed_heights": [
+              1.0283235311508179,
+              1.0283235311508179,
+              1.0283235311508179,
+              1.0283235311508179,
+              1.0283235311508179
+            ]
+          },
+          "0|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0240734815597534,
+            "predicted_height": 1.02621328830719,
+            "prediction_interval_95": [
+              1.0159632335532807,
+              1.0364633430610992
+            ],
+            "seed_heights": [
+              1.0240734815597534,
+              1.0240734815597534,
+              1.0240734815597534,
+              1.0240734815597534,
+              1.0240734815597534
+            ]
+          },
+          "0|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0235035419464111,
+            "predicted_height": 1.0253386497497559,
+            "prediction_interval_95": [
+              1.0153932848218794,
+              1.0352840146776323
+            ],
+            "seed_heights": [
+              1.0235035419464111,
+              1.0235035419464111,
+              1.0235035419464111,
+              1.0235035419464111,
+              1.0235035419464111
+            ]
+          },
+          "0|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0799204111099243,
+            "predicted_height": 1.0833560228347778,
+            "prediction_interval_95": [
+              1.0707356723345505,
+              1.0959763733350052
+            ],
+            "seed_heights": [
+              1.0799204111099243,
+              1.0799204111099243,
+              1.0799204111099243,
+              1.0799204111099243,
+              1.0799204111099243
+            ]
+          },
+          "1|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 6.601954746246338,
+            "predicted_height": 7.139381313323975,
+            "prediction_interval_95": [
+              -5.527217961950642,
+              19.805980588598594
+            ],
+            "seed_heights": [
+              12.109024047851562,
+              5.185357093811035,
+              6.446625232696533,
+              4.316949844360352,
+              4.951817512512207
+            ]
+          },
+          "1|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              true,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 13.162655448913574,
+            "predicted_height": 18.37088041305542,
+            "prediction_interval_95": [
+              -18.93397197029204,
+              55.67573279640288
+            ],
+            "seed_heights": [
+              10.058154106140137,
+              7.807232856750488,
+              2.464038848876953,
+              31.529109954833984,
+              13.954741477966309
+            ]
+          },
+          "1|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0522563695907592,
+            "predicted_height": 1.050587797164917,
+            "prediction_interval_95": [
+              1.0392764061465902,
+              1.0618991881832436
+            ],
+            "seed_heights": [
+              1.0562440156936646,
+              1.0529597997665405,
+              1.0484380722045898,
+              1.052209496498108,
+              1.0514304637908936
+            ]
+          },
+          "1|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.011038327217102,
+            "predicted_height": 1.0102862119674683,
+            "prediction_interval_95": [
+              1.003908003704155,
+              1.0166644202307815
+            ],
+            "seed_heights": [
+              1.013165831565857,
+              1.0110973119735718,
+              1.0097222328186035,
+              1.0111243724822998,
+              1.0100818872451782
+            ]
+          },
+          "1|soft-min": {
+            "converged": [
+              true,
+              true,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 54.509850311279294,
+            "predicted_height": 53.3917724609375,
+            "prediction_interval_95": [
+              44.90182478405091,
+              61.8817201378241
+            ],
+            "seed_heights": [
+              54.8992919921875,
+              54.528343200683594,
+              55.100196838378906,
+              54.64116287231445,
+              53.38025665283203
+            ]
+          },
+          "2|bias-corrected": {
+            "converged": [
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 8.083296775817871,
+            "predicted_height": 8.815043067932129,
+            "prediction_interval_95": [
+              -1.814962433846917,
+              19.445048569711176
+            ],
+            "seed_heights": [
+              12.617536544799805,
+              6.956980228424072,
+              7.164130210876465,
+              6.775308132171631,
+              6.902528762817383
+            ]
+          },
+          "2|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              true,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 46.8748046875,
+            "predicted_height": 46.76729202270508,
+            "prediction_interval_95": [
+              44.423595753986106,
+              49.11098829142405
+            ],
+            "seed_heights": [
+              47.06661605834961,
+              46.701297760009766,
+              46.112159729003906,
+              47.55686950683594,
+              46.93708038330078
+            ]
+          },
+          "2|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.070214867591858,
+            "predicted_height": 1.07016978263855,
+            "prediction_interval_95": [
+              1.0547130289816475,
+              1.0856265362954522
+            ],
+            "seed_heights": [
+              1.0788615942001343,
+              1.0764352083206177,
+              1.0630223751068115,
+              1.0668973922729492,
+              1.0658577680587769
+            ]
+          },
+          "2|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0093814849853515,
+            "predicted_height": 1.009398055076599,
+            "prediction_interval_95": [
+              1.000821831037742,
+              1.0179742791154562
+            ],
+            "seed_heights": [
+              1.0115922689437866,
+              1.011563777923584,
+              1.006754994392395,
+              1.0090901851654053,
+              1.007906198501587
+            ]
+          },
+          "2|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 3.737040948867798,
+            "predicted_height": 3.6119742393493652,
+            "prediction_interval_95": [
+              2.7302918285671,
+              4.49365665013163
+            ],
+            "seed_heights": [
+              4.210572242736816,
+              3.7537436485290527,
+              3.7835025787353516,
+              3.4981179237365723,
+              3.4392683506011963
+            ]
+          }
+        },
+        "errors": {
+          "cross_model_error_correlation": 0.9976245541116527,
+          "mean_optimal_children": 1.9043296089385475,
+          "n_children": 60144,
+          "n_parents": 10024,
+          "prediction_error_A_mean": 1.1601364612579346,
+          "prediction_error_A_sd": 1.8722738027572632,
+          "prediction_error_B_mean": 1.155200719833374,
+          "prediction_error_B_sd": 1.8706022500991821,
+          "true_child_variation_sd": 0.8238577842712402
+        }
+      },
+      "9": {
+        "cells": {
+          "0.25|bias-corrected": {
+            "converged": [
+              false,
+              true,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 11.281895637512207,
+            "predicted_height": 10.383202362060548,
+            "prediction_interval_95": [
+              8.480883140919113,
+              12.285521583201982
+            ],
+            "seed_heights": [
+              10.439977645874023,
+              12.097301483154297,
+              11.066142082214355,
+              12.235618591308594,
+              10.570438385009766
+            ]
+          },
+          "0.25|cross-fitted": {
+            "converged": [
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0399391889572143,
+            "predicted_height": 1.036543083190918,
+            "prediction_interval_95": [
+              1.0272033169723556,
+              1.0458828494094803
+            ],
+            "seed_heights": [
+              1.0384365320205688,
+              1.0413089990615845,
+              1.0424444675445557,
+              1.0354132652282715,
+              1.0420926809310913
+            ]
+          },
+          "0.25|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.005856442451477,
+            "predicted_height": 1.0046068191528321,
+            "prediction_interval_95": [
+              1.0013810447397922,
+              1.007832593565872
+            ],
+            "seed_heights": [
+              1.0056685209274292,
+              1.0058352947235107,
+              1.0060356855392456,
+              1.0057481527328491,
+              1.0059945583343506
+            ]
+          },
+          "0.25|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.004595685005188,
+            "predicted_height": 1.0033558368682862,
+            "prediction_interval_95": [
+              1.0006795160036317,
+              1.0060321577329407
+            ],
+            "seed_heights": [
+              1.004601001739502,
+              1.0042808055877686,
+              1.0047473907470703,
+              1.0043865442276,
+              1.004962682723999
+            ]
+          },
+          "0.25|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.234781527519226,
+            "predicted_height": 1.2290132284164428,
+            "prediction_interval_95": [
+              1.2162707061876477,
+              1.241755750645238
+            ],
+            "seed_heights": [
+              1.233446478843689,
+              1.2364764213562012,
+              1.233285665512085,
+              1.230140209197998,
+              1.2405588626861572
+            ]
+          },
+          "0.5|bias-corrected": {
+            "converged": [
+              false,
+              true,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 11.819258499145509,
+            "predicted_height": 9.973064422607422,
+            "prediction_interval_95": [
+              5.2376045776466436,
+              14.708524267568201
+            ],
+            "seed_heights": [
+              10.16533088684082,
+              13.477925300598145,
+              11.38986587524414,
+              13.826931953430176,
+              10.236238479614258
+            ]
+          },
+          "0.5|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              false
+            ],
+            "covered": true,
+            "observed_height": 1.2152816534042359,
+            "predicted_height": 1.2115272521972655,
+            "prediction_interval_95": [
+              1.1837592007885724,
+              1.2392953036059586
+            ],
+            "seed_heights": [
+              1.2114181518554688,
+              1.212890625,
+              1.2129688262939453,
+              1.2172424793243408,
+              1.2218881845474243
+            ]
+          },
+          "0.5|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.009351873397827,
+            "predicted_height": 1.0083173751831054,
+            "prediction_interval_95": [
+              1.0046272015981772,
+              1.0120075487680336
+            ],
+            "seed_heights": [
+              1.0086036920547485,
+              1.0096513032913208,
+              1.0100616216659546,
+              1.0089994668960571,
+              1.0094432830810547
+            ]
+          },
+          "0.5|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0030807256698608,
+            "predicted_height": 1.002524995803833,
+            "prediction_interval_95": [
+              0.9999015848441603,
+              1.0051484067635057
+            ],
+            "seed_heights": [
+              1.0030730962753296,
+              1.0028738975524902,
+              1.0030310153961182,
+              1.0029523372650146,
+              1.0034732818603516
+            ]
+          },
+          "0.5|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.9382676601409912,
+            "predicted_height": 1.9082171440124511,
+            "prediction_interval_95": [
+              1.81860672700268,
+              1.9978275610222223
+            ],
+            "seed_heights": [
+              1.9260599613189697,
+              1.9481438398361206,
+              1.9208810329437256,
+              1.8791536092758179,
+              2.0170998573303223
+            ]
+          },
+          "0|bias-corrected": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": false,
+            "observed_height": 10.622522354125977,
+            "predicted_height": 10.5,
+            "prediction_interval_95": [
+              10.471494348670294,
+              10.528505651329706
+            ],
+            "seed_heights": [
+              10.622522354125977,
+              10.622522354125977,
+              10.622522354125977,
+              10.622522354125977,
+              10.622522354125977
+            ]
+          },
+          "0|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0079126358032227,
+            "predicted_height": 1.006235122680664,
+            "prediction_interval_95": [
+              1.001644996625558,
+              1.01082524873577
+            ],
+            "seed_heights": [
+              1.0079126358032227,
+              1.0079126358032227,
+              1.0079126358032227,
+              1.0079126358032227,
+              1.0079126358032227
+            ]
+          },
+          "0|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0062450170516968,
+            "predicted_height": 1.0047599077224731,
+            "prediction_interval_95": [
+              1.0007128626051123,
+              1.008806952839834
+            ],
+            "seed_heights": [
+              1.0062450170516968,
+              1.0062450170516968,
+              1.0062450170516968,
+              1.0062450170516968,
+              1.0062450170516968
+            ]
+          },
+          "0|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0061596632003784,
+            "predicted_height": 1.0045855045318604,
+            "prediction_interval_95": [
+              1.0006851871209406,
+              1.0084858219427801
+            ],
+            "seed_heights": [
+              1.0061596632003784,
+              1.0061596632003784,
+              1.0061596632003784,
+              1.0061596632003784,
+              1.0061596632003784
+            ]
+          },
+          "0|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0542267560958862,
+            "predicted_height": 1.0528292655944824,
+            "prediction_interval_95": [
+              1.0468676780486628,
+              1.058790853140302
+            ],
+            "seed_heights": [
+              1.0542267560958862,
+              1.0542267560958862,
+              1.0542267560958862,
+              1.0542267560958862,
+              1.0542267560958862
+            ]
+          },
+          "1|bias-corrected": {
+            "converged": [
+              false,
+              true,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 12.960408210754395,
+            "predicted_height": 9.228300189971923,
+            "prediction_interval_95": [
+              -1.5193169981166967,
+              19.975917378060544
+            ],
+            "seed_heights": [
+              10.016478538513184,
+              16.32526206970215,
+              12.192956924438477,
+              17.11055564880371,
+              9.156787872314453
+            ]
+          },
+          "1|cross-fitted": {
+            "converged": [
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 2.262795639038086,
+            "predicted_height": 2.1390472888946532,
+            "prediction_interval_95": [
+              1.9161427052661901,
+              2.3619518725231163
+            ],
+            "seed_heights": [
+              2.168799877166748,
+              2.1349036693573,
+              2.62216854095459,
+              2.016446828842163,
+              2.371659278869629
+            ]
+          },
+          "1|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0147274017333985,
+            "predicted_height": 1.014290452003479,
+            "prediction_interval_95": [
+              1.009621935440738,
+              1.01895896856622
+            ],
+            "seed_heights": [
+              1.0147407054901123,
+              1.014805793762207,
+              1.0158047676086426,
+              1.0139439105987549,
+              1.0143418312072754
+            ]
+          },
+          "1|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.001425838470459,
+            "predicted_height": 1.0012741804122924,
+            "prediction_interval_95": [
+              0.999173682962872,
+              1.0033746778617127
+            ],
+            "seed_heights": [
+              1.0017904043197632,
+              1.0006968975067139,
+              1.0009592771530151,
+              1.0017834901809692,
+              1.0018991231918335
+            ]
+          },
+          "1|soft-min": {
+            "converged": [
+              true,
+              false,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 3.181435251235962,
+            "predicted_height": 3.0286652088165282,
+            "prediction_interval_95": [
+              2.3420440274016956,
+              3.715286390231361
+            ],
+            "seed_heights": [
+              2.8791022300720215,
+              4.251924514770508,
+              2.878847122192383,
+              2.877204656600952,
+              3.0200977325439453
+            ]
+          },
+          "2|bias-corrected": {
+            "converged": [
+              false,
+              true,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 15.600736999511719,
+            "predicted_height": 10.6971040725708,
+            "prediction_interval_95": [
+              -3.204854237002337,
+              24.599062382143938
+            ],
+            "seed_heights": [
+              9.962569236755371,
+              22.056636810302734,
+              14.268614768981934,
+              23.695280075073242,
+              8.020584106445312
+            ]
+          },
+          "2|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 47.406185913085935,
+            "predicted_height": 47.147865295410156,
+            "prediction_interval_95": [
+              45.207371462784714,
+              49.0883591280356
+            ],
+            "seed_heights": [
+              48.16766357421875,
+              47.305938720703125,
+              47.61919021606445,
+              46.79479217529297,
+              47.14334487915039
+            ]
+          },
+          "2|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.01896333694458,
+            "predicted_height": 1.0196731567382813,
+            "prediction_interval_95": [
+              1.0128779277707354,
+              1.0264683857058272
+            ],
+            "seed_heights": [
+              1.0218000411987305,
+              1.0167791843414307,
+              1.017151117324829,
+              1.0196747779846191,
+              1.019411563873291
+            ]
+          },
+          "2|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0013798952102662,
+            "predicted_height": 1.0009883880615233,
+            "prediction_interval_95": [
+              0.9990492068212963,
+              1.0029275693017505
+            ],
+            "seed_heights": [
+              1.002285361289978,
+              1.0006723403930664,
+              1.000563383102417,
+              1.001746654510498,
+              1.001631736755371
+            ]
+          },
+          "2|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 2.7855785846710206,
+            "predicted_height": 2.7806511878967286,
+            "prediction_interval_95": [
+              2.7128916872078164,
+              2.848410688585641
+            ],
+            "seed_heights": [
+              2.7831666469573975,
+              2.821453094482422,
+              2.7651987075805664,
+              2.7530579566955566,
+              2.80501651763916
+            ]
+          }
+        },
+        "errors": {
+          "cross_model_error_correlation": 0.997529964501364,
+          "mean_optimal_children": 2.4378491620111733,
+          "n_children": 90216,
+          "n_parents": 10024,
+          "prediction_error_A_mean": 1.089644193649292,
+          "prediction_error_A_sd": 1.8341354131698608,
+          "prediction_error_B_mean": 1.084591269493103,
+          "prediction_error_B_sd": 1.832495927810669,
+          "true_child_variation_sd": 0.8030672669410706
+        }
+      }
+    },
+    "8-puzzle": {
+      "2": {
+        "cells": {
+          "0.25|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 18.04382438659668,
+            "predicted_height": 25.917827224731447,
+            "prediction_interval_95": [
+              10.005029262172554,
+              41.83062518729034
+            ],
+            "seed_heights": [
+              18.025108337402344,
+              17.80926513671875,
+              18.245834350585938,
+              18.22582244873047,
+              17.9130916595459
+            ]
+          },
+          "0.25|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0663005828857421,
+            "predicted_height": 1.0877830028533935,
+            "prediction_interval_95": [
+              1.03567680700748,
+              1.139889198699307
+            ],
+            "seed_heights": [
+              1.0629328489303589,
+              1.0655983686447144,
+              1.0579115152359009,
+              1.0621252059936523,
+              1.0829349756240845
+            ]
+          },
+          "0.25|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0553952217102052,
+            "predicted_height": 1.0709537506103515,
+            "prediction_interval_95": [
+              1.0301654934794853,
+              1.1117420077412177
+            ],
+            "seed_heights": [
+              1.0550596714019775,
+              1.0498173236846924,
+              1.0532840490341187,
+              1.0562232732772827,
+              1.062591791152954
+            ]
+          },
+          "0.25|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.073159384727478,
+            "predicted_height": 1.0958529233932495,
+            "prediction_interval_95": [
+              1.041888183946286,
+              1.149817662840213
+            ],
+            "seed_heights": [
+              1.0756957530975342,
+              1.0669443607330322,
+              1.0734938383102417,
+              1.0715630054473877,
+              1.0780999660491943
+            ]
+          },
+          "0.25|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.147527027130127,
+            "predicted_height": 1.1687984466552734,
+            "prediction_interval_95": [
+              1.1062327572286943,
+              1.2313641360818526
+            ],
+            "seed_heights": [
+              1.1504203081130981,
+              1.1384875774383545,
+              1.1491973400115967,
+              1.1481521129608154,
+              1.15137779712677
+            ]
+          },
+          "0.5|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 18.5414680480957,
+            "predicted_height": 24.09961357116699,
+            "prediction_interval_95": [
+              5.878104670047822,
+              42.32112247228616
+            ],
+            "seed_heights": [
+              18.371061325073242,
+              17.920717239379883,
+              19.457881927490234,
+              18.79121208190918,
+              18.166467666625977
+            ]
+          },
+          "0.5|cross-fitted": {
+            "converged": [
+              true,
+              false,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0970931768417358,
+            "predicted_height": 1.1200440883636475,
+            "prediction_interval_95": [
+              1.0546401717103726,
+              1.1854480050169225
+            ],
+            "seed_heights": [
+              1.0851013660430908,
+              1.092136025428772,
+              1.0804697275161743,
+              1.1101582050323486,
+              1.1176005601882935
+            ]
+          },
+          "0.5|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0659528732299806,
+            "predicted_height": 1.0818265914916991,
+            "prediction_interval_95": [
+              1.0350286064362522,
+              1.128624576547146
+            ],
+            "seed_heights": [
+              1.0658841133117676,
+              1.057108998298645,
+              1.0630885362625122,
+              1.0680392980575562,
+              1.0756434202194214
+            ]
+          },
+          "0.5|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0802757263183593,
+            "predicted_height": 1.0995875358581544,
+            "prediction_interval_95": [
+              1.0365242308229392,
+              1.1626508408933696
+            ],
+            "seed_heights": [
+              1.0905834436416626,
+              1.071370005607605,
+              1.0825086832046509,
+              1.077141523361206,
+              1.0797749757766724
+            ]
+          },
+          "0.5|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.2202122449874877,
+            "predicted_height": 1.238006830215454,
+            "prediction_interval_95": [
+              1.1586573494381085,
+              1.3173563109927997
+            ],
+            "seed_heights": [
+              1.2264569997787476,
+              1.2025091648101807,
+              1.223253607749939,
+              1.22463858127594,
+              1.2242028713226318
+            ]
+          },
+          "0|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 17.792957305908203,
+            "predicted_height": 29.5,
+            "prediction_interval_95": [
+              29.324864155101086,
+              29.675135844898914
+            ],
+            "seed_heights": [
+              17.792957305908203,
+              17.792957305908203,
+              17.792957305908203,
+              17.792957305908203,
+              17.792957305908203
+            ]
+          },
+          "0|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.056199073791504,
+            "predicted_height": 1.0709425210952759,
+            "prediction_interval_95": [
+              1.030223701403677,
+              1.1116613407868747
+            ],
+            "seed_heights": [
+              1.056199073791504,
+              1.056199073791504,
+              1.056199073791504,
+              1.056199073791504,
+              1.056199073791504
+            ]
+          },
+          "0|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0519906282424927,
+            "predicted_height": 1.0661051273345947,
+            "prediction_interval_95": [
+              1.0295813485114034,
+              1.102628906157786
+            ],
+            "seed_heights": [
+              1.0519906282424927,
+              1.0519906282424927,
+              1.0519906282424927,
+              1.0519906282424927,
+              1.0519906282424927
+            ]
+          },
+          "0|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0682506561279297,
+            "predicted_height": 1.0964086055755615,
+            "prediction_interval_95": [
+              1.0461482278914118,
+              1.1466689832597112
+            ],
+            "seed_heights": [
+              1.0682506561279297,
+              1.0682506561279297,
+              1.0682506561279297,
+              1.0682506561279297,
+              1.0682506561279297
+            ]
+          },
+          "0|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.101202130317688,
+            "predicted_height": 1.128011703491211,
+            "prediction_interval_95": [
+              1.0735971798240003,
+              1.1824262271584216
+            ],
+            "seed_heights": [
+              1.101202130317688,
+              1.101202130317688,
+              1.101202130317688,
+              1.101202130317688,
+              1.101202130317688
+            ]
+          },
+          "1|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 19.413052368164063,
+            "predicted_height": 25.65414047241211,
+            "prediction_interval_95": [
+              5.949097540437645,
+              45.35918340438657
+            ],
+            "seed_heights": [
+              19.10076904296875,
+              18.075008392333984,
+              21.127880096435547,
+              19.879867553710938,
+              18.881736755371094
+            ]
+          },
+          "1|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              false,
+              true,
+              false
+            ],
+            "covered": true,
+            "observed_height": 1.246701192855835,
+            "predicted_height": 1.2549930572509767,
+            "prediction_interval_95": [
+              1.1192887968944814,
+              1.390697317607472
+            ],
+            "seed_heights": [
+              1.2176930904388428,
+              1.246921420097351,
+              1.2025338411331177,
+              1.2746796607971191,
+              1.2916779518127441
+            ]
+          },
+          "1|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1059069633483887,
+            "predicted_height": 1.1223003149032593,
+            "prediction_interval_95": [
+              1.0499333597147278,
+              1.1946672700917909
+            ],
+            "seed_heights": [
+              1.0995982885360718,
+              1.0931291580200195,
+              1.101539969444275,
+              1.112215518951416,
+              1.1230518817901611
+            ]
+          },
+          "1|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1027903318405152,
+            "predicted_height": 1.1274553775787353,
+            "prediction_interval_95": [
+              1.0205501560102337,
+              1.2343605991472368
+            ],
+            "seed_heights": [
+              1.115283727645874,
+              1.0975630283355713,
+              1.0990424156188965,
+              1.1046158075332642,
+              1.0974466800689697
+            ]
+          },
+          "1|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.3981018543243409,
+            "predicted_height": 1.4296236276626586,
+            "prediction_interval_95": [
+              1.295251411182818,
+              1.5639958441424993
+            ],
+            "seed_heights": [
+              1.397889494895935,
+              1.380659580230713,
+              1.3914155960083008,
+              1.4224674701690674,
+              1.398077130317688
+            ]
+          },
+          "2|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 21.784416580200194,
+            "predicted_height": 24.990629196166992,
+            "prediction_interval_95": [
+              3.119519528743716,
+              46.86173886359027
+            ],
+            "seed_heights": [
+              21.693525314331055,
+              18.754732131958008,
+              23.980165481567383,
+              21.982681274414062,
+              22.51097869873047
+            ]
+          },
+          "2|cross-fitted": {
+            "converged": [
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 1.8578565120697021,
+            "predicted_height": 1.8617424249649048,
+            "prediction_interval_95": [
+              1.4619738987589779,
+              2.261510951170832
+            ],
+            "seed_heights": [
+              1.8075032234191895,
+              1.905918002128601,
+              1.7277956008911133,
+              1.8903450965881348,
+              1.9577206373214722
+            ]
+          },
+          "2|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.2595075368881226,
+            "predicted_height": 1.273599123954773,
+            "prediction_interval_95": [
+              1.1087868236576994,
+              1.4384114242518466
+            ],
+            "seed_heights": [
+              1.2512567043304443,
+              1.2335022687911987,
+              1.239534616470337,
+              1.2576688528060913,
+              1.3155752420425415
+            ]
+          },
+          "2|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1933754444122315,
+            "predicted_height": 1.2312965154647828,
+            "prediction_interval_95": [
+              1.0295364365685158,
+              1.4330565943610498
+            ],
+            "seed_heights": [
+              1.2212474346160889,
+              1.1916096210479736,
+              1.1835674047470093,
+              1.1916879415512085,
+              1.178764820098877
+            ]
+          },
+          "2|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.923879361152649,
+            "predicted_height": 2.0050459623336794,
+            "prediction_interval_95": [
+              1.7610778124947273,
+              2.2490141121726315
+            ],
+            "seed_heights": [
+              1.9267396926879883,
+              1.920245885848999,
+              1.8973803520202637,
+              1.9748936891555786,
+              1.900137186050415
+            ]
+          }
+        },
+        "errors": {
+          "cross_model_error_correlation": 0.9253175808560132,
+          "mean_optimal_children": 1.2076007199224699,
+          "n_children": 28892,
+          "n_parents": 14446,
+          "prediction_error_A_mean": 0.6560712456703186,
+          "prediction_error_A_sd": 2.205486536026001,
+          "prediction_error_B_mean": 0.48219889402389526,
+          "prediction_error_B_sd": 2.226311445236206,
+          "true_child_variation_sd": 0.9782136678695679
+        }
+      },
+      "3": {
+        "cells": {
+          "0.25|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 17.863032150268555,
+            "predicted_height": 25.4310359954834,
+            "prediction_interval_95": [
+              5.028937937172827,
+              45.83313405379397
+            ],
+            "seed_heights": [
+              17.897323608398438,
+              17.700912475585938,
+              17.690670013427734,
+              17.91987419128418,
+              18.106380462646484
+            ]
+          },
+          "0.25|cross-fitted": {
+            "converged": [
+              true,
+              false,
+              true,
+              true,
+              false
+            ],
+            "covered": true,
+            "observed_height": 1.0474115371704102,
+            "predicted_height": 1.059963631629944,
+            "prediction_interval_95": [
+              1.0150769544147877,
+              1.1048503088451
+            ],
+            "seed_heights": [
+              1.0501960515975952,
+              1.0448625087738037,
+              1.0453892946243286,
+              1.0461907386779785,
+              1.0504190921783447
+            ]
+          },
+          "0.25|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0300698757171631,
+            "predicted_height": 1.0395642042160034,
+            "prediction_interval_95": [
+              1.0110113366839748,
+              1.068117071748032
+            ],
+            "seed_heights": [
+              1.0271434783935547,
+              1.0286588668823242,
+              1.032446265220642,
+              1.028973937034607,
+              1.0331268310546875
+            ]
+          },
+          "0.25|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0394241571426392,
+            "predicted_height": 1.049857759475708,
+            "prediction_interval_95": [
+              1.0140064054103393,
+              1.0857091135410766
+            ],
+            "seed_heights": [
+              1.0338270664215088,
+              1.037311315536499,
+              1.0423352718353271,
+              1.0400549173355103,
+              1.0435922145843506
+            ]
+          },
+          "0.25|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.121747326850891,
+            "predicted_height": 1.1278982162475586,
+            "prediction_interval_95": [
+              1.0809456738088397,
+              1.1748507586862775
+            ],
+            "seed_heights": [
+              1.1140704154968262,
+              1.1183542013168335,
+              1.1211882829666138,
+              1.1251757144927979,
+              1.1299480199813843
+            ]
+          },
+          "0.5|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 18.09117660522461,
+            "predicted_height": 24.52794075012207,
+            "prediction_interval_95": [
+              5.431328017584882,
+              43.62455348265926
+            ],
+            "seed_heights": [
+              18.117923736572266,
+              17.826356887817383,
+              17.753063201904297,
+              18.209272384643555,
+              18.549266815185547
+            ]
+          },
+          "0.5|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              false,
+              true,
+              false
+            ],
+            "covered": true,
+            "observed_height": 1.0712141036987304,
+            "predicted_height": 1.0949774026870727,
+            "prediction_interval_95": [
+              1.0336550658786106,
+              1.1562997394955348
+            ],
+            "seed_heights": [
+              1.0661481618881226,
+              1.0640546083450317,
+              1.0710399150848389,
+              1.0725537538528442,
+              1.082274079322815
+            ]
+          },
+          "0.5|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0319355010986329,
+            "predicted_height": 1.0401273488998413,
+            "prediction_interval_95": [
+              1.0115868688112997,
+              1.0686678289883829
+            ],
+            "seed_heights": [
+              1.028770089149475,
+              1.0312498807907104,
+              1.0352190732955933,
+              1.0280636548995972,
+              1.036374807357788
+            ]
+          },
+          "0.5|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0389334440231324,
+            "predicted_height": 1.0407367944717407,
+            "prediction_interval_95": [
+              1.0085293209161061,
+              1.0729442680273753
+            ],
+            "seed_heights": [
+              1.0314414501190186,
+              1.0429726839065552,
+              1.0389020442962646,
+              1.0360972881317139,
+              1.0452537536621094
+            ]
+          },
+          "0.5|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1867582321166992,
+            "predicted_height": 1.1801884651184082,
+            "prediction_interval_95": [
+              1.1205347650728024,
+              1.2398421651640141
+            ],
+            "seed_heights": [
+              1.1771949529647827,
+              1.178734540939331,
+              1.1844860315322876,
+              1.193837285041809,
+              1.1995383501052856
+            ]
+          },
+          "0|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 17.721843719482422,
+            "predicted_height": 29.5,
+            "prediction_interval_95": [
+              29.32682861251339,
+              29.67317138748661
+            ],
+            "seed_heights": [
+              17.721843719482422,
+              17.721843719482422,
+              17.721843719482422,
+              17.721843719482422,
+              17.721843719482422
+            ]
+          },
+          "0|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0445152521133423,
+            "predicted_height": 1.0496485233306885,
+            "prediction_interval_95": [
+              1.016480775827605,
+              1.0828162708337719
+            ],
+            "seed_heights": [
+              1.0445152521133423,
+              1.0445152521133423,
+              1.0445152521133423,
+              1.0445152521133423,
+              1.0445152521133423
+            ]
+          },
+          "0|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0298405885696411,
+            "predicted_height": 1.0420840978622437,
+            "prediction_interval_95": [
+              1.0142657656362428,
+              1.0699024300882445
+            ],
+            "seed_heights": [
+              1.0298405885696411,
+              1.0298405885696411,
+              1.0298405885696411,
+              1.0298405885696411,
+              1.0298405885696411
+            ]
+          },
+          "0|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0387821197509766,
+            "predicted_height": 1.0620993375778198,
+            "prediction_interval_95": [
+              1.0239920721375344,
+              1.1002066030181052
+            ],
+            "seed_heights": [
+              1.0387821197509766,
+              1.0387821197509766,
+              1.0387821197509766,
+              1.0387821197509766,
+              1.0387821197509766
+            ]
+          },
+          "0|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0749682188034058,
+            "predicted_height": 1.0951182842254639,
+            "prediction_interval_95": [
+              1.0528659452808835,
+              1.1373706231700442
+            ],
+            "seed_heights": [
+              1.0749682188034058,
+              1.0749682188034058,
+              1.0749682188034058,
+              1.0749682188034058,
+              1.0749682188034058
+            ]
+          },
+          "1|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 22.918133544921876,
+            "predicted_height": 25.536845779418947,
+            "prediction_interval_95": [
+              5.456007249803328,
+              45.617684309034566
+            ],
+            "seed_heights": [
+              30.05998992919922,
+              18.21086311340332,
+              18.303510665893555,
+              18.93679428100586,
+              29.079509735107422
+            ]
+          },
+          "1|cross-fitted": {
+            "converged": [
+              false,
+              true,
+              true,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 1.2020028114318848,
+            "predicted_height": 1.2211753368377685,
+            "prediction_interval_95": [
+              1.0933004896436371,
+              1.3490501840318998
+            ],
+            "seed_heights": [
+              1.1902148723602295,
+              1.1721965074539185,
+              1.2055913209915161,
+              1.206797480583191,
+              1.2352138757705688
+            ]
+          },
+          "1|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.045111107826233,
+            "predicted_height": 1.0491162061691284,
+            "prediction_interval_95": [
+              1.014032198032556,
+              1.0842002143057008
+            ],
+            "seed_heights": [
+              1.0430124998092651,
+              1.0426870584487915,
+              1.0482665300369263,
+              1.0394022464752197,
+              1.052187204360962
+            ]
+          },
+          "1|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0446485519409179,
+            "predicted_height": 1.0349023818969727,
+            "prediction_interval_95": [
+              0.9937109969140215,
+              1.0760937668799238
+            ],
+            "seed_heights": [
+              1.0361617803573608,
+              1.0524338483810425,
+              1.0393770933151245,
+              1.045509934425354,
+              1.049760103225708
+            ]
+          },
+          "1|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.3324385404586792,
+            "predicted_height": 1.307360339164734,
+            "prediction_interval_95": [
+              1.2079449454680957,
+              1.4067757328613721
+            ],
+            "seed_heights": [
+              1.333878993988037,
+              1.3039621114730835,
+              1.3255356550216675,
+              1.3486031293869019,
+              1.350212812423706
+            ]
+          },
+          "2|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 24.346882247924803,
+            "predicted_height": 22.67030487060547,
+            "prediction_interval_95": [
+              1.2562936832104405,
+              44.084316058000496
+            ],
+            "seed_heights": [
+              32.04204559326172,
+              19.391159057617188,
+              18.75021743774414,
+              21.015901565551758,
+              30.53508758544922
+            ]
+          },
+          "2|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "covered": true,
+            "observed_height": 1.7613996982574462,
+            "predicted_height": 1.752035427093506,
+            "prediction_interval_95": [
+              1.504552884522087,
+              1.9995179696649248
+            ],
+            "seed_heights": [
+              1.6599745750427246,
+              1.7474682331085205,
+              1.7912065982818604,
+              1.71943199634552,
+              1.888917088508606
+            ]
+          },
+          "2|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1018186807632446,
+            "predicted_height": 1.0931197166442872,
+            "prediction_interval_95": [
+              1.0171501671900247,
+              1.1690892660985497
+            ],
+            "seed_heights": [
+              1.0921308994293213,
+              1.0959703922271729,
+              1.109870433807373,
+              1.0933266878128052,
+              1.1177949905395508
+            ]
+          },
+          "2|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0704393625259399,
+            "predicted_height": 1.0452702522277832,
+            "prediction_interval_95": [
+              0.9693161680566126,
+              1.1212243363989538
+            ],
+            "seed_heights": [
+              1.0577654838562012,
+              1.064888834953308,
+              1.0539116859436035,
+              1.0859111547470093,
+              1.0897196531295776
+            ]
+          },
+          "2|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.7448025226593018,
+            "predicted_height": 1.6863258838653565,
+            "prediction_interval_95": [
+              1.4779386602352105,
+              1.8947131074955026
+            ],
+            "seed_heights": [
+              1.7506282329559326,
+              1.6604704856872559,
+              1.7293126583099365,
+              1.7975573539733887,
+              1.7860438823699951
+            ]
+          }
+        },
+        "errors": {
+          "cross_model_error_correlation": 0.9260031134095671,
+          "mean_optimal_children": 1.7206839263463936,
+          "n_children": 43338,
+          "n_parents": 14446,
+          "prediction_error_A_mean": 0.6423389315605164,
+          "prediction_error_A_sd": 2.2102420330047607,
+          "prediction_error_B_mean": 0.4667389988899231,
+          "prediction_error_B_sd": 2.231996774673462,
+          "true_child_variation_sd": 0.9891182780265808
+        }
+      },
+      "4": {
+        "cells": {
+          "0.25|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 17.882730865478514,
+            "predicted_height": 21.966760635375977,
+            "prediction_interval_95": [
+              4.660043351492295,
+              39.27347791925966
+            ],
+            "seed_heights": [
+              18.004039764404297,
+              17.86014747619629,
+              17.74479103088379,
+              17.92232894897461,
+              17.882347106933594
+            ]
+          },
+          "0.25|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0511539697647094,
+            "predicted_height": 1.0590717792510986,
+            "prediction_interval_95": [
+              1.0112742542776139,
+              1.1068693042245834
+            ],
+            "seed_heights": [
+              1.0509834289550781,
+              1.0553619861602783,
+              1.052059531211853,
+              1.048974633216858,
+              1.04839026927948
+            ]
+          },
+          "0.25|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.023577666282654,
+            "predicted_height": 1.0368723154067994,
+            "prediction_interval_95": [
+              1.0100359800882508,
+              1.063708650725348
+            ],
+            "seed_heights": [
+              1.0249342918395996,
+              1.0225616693496704,
+              1.0226397514343262,
+              1.0249004364013672,
+              1.0228521823883057
+            ]
+          },
+          "0.25|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0291796922683716,
+            "predicted_height": 1.046776533126831,
+            "prediction_interval_95": [
+              1.0118286358842015,
+              1.0817244303694606
+            ],
+            "seed_heights": [
+              1.0297311544418335,
+              1.0272780656814575,
+              1.0269134044647217,
+              1.0315971374511719,
+              1.0303786993026733
+            ]
+          },
+          "0.25|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1163384675979615,
+            "predicted_height": 1.130939817428589,
+            "prediction_interval_95": [
+              1.0852202041330195,
+              1.1766594307241585
+            ],
+            "seed_heights": [
+              1.1177116632461548,
+              1.1151418685913086,
+              1.112176537513733,
+              1.116439700126648,
+              1.120222568511963
+            ]
+          },
+          "0.5|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 18.167033004760743,
+            "predicted_height": 22.438871002197267,
+            "prediction_interval_95": [
+              4.059105417822352,
+              40.81863658657218
+            ],
+            "seed_heights": [
+              18.435962677001953,
+              18.053272247314453,
+              17.96885108947754,
+              18.165042877197266,
+              18.2120361328125
+            ]
+          },
+          "0.5|cross-fitted": {
+            "converged": [
+              true,
+              false,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.082776713371277,
+            "predicted_height": 1.0913257598876953,
+            "prediction_interval_95": [
+              1.0231426484417079,
+              1.1595088713336827
+            ],
+            "seed_heights": [
+              1.0680527687072754,
+              1.0911365747451782,
+              1.0920382738113403,
+              1.0847164392471313,
+              1.077939510345459
+            ]
+          },
+          "0.5|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.02201988697052,
+            "predicted_height": 1.035132360458374,
+            "prediction_interval_95": [
+              1.0069989085263562,
+              1.0632658123903918
+            ],
+            "seed_heights": [
+              1.0228644609451294,
+              1.0217902660369873,
+              1.0210542678833008,
+              1.022547721862793,
+              1.0218427181243896
+            ]
+          },
+          "0.5|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0232187271118165,
+            "predicted_height": 1.0380934238433839,
+            "prediction_interval_95": [
+              1.0031461813814067,
+              1.073040666305361
+            ],
+            "seed_heights": [
+              1.0243892669677734,
+              1.0185388326644897,
+              1.0217300653457642,
+              1.0264016389846802,
+              1.0250338315963745
+            ]
+          },
+          "0.5|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.1758368730545044,
+            "predicted_height": 1.1851977109909058,
+            "prediction_interval_95": [
+              1.1315643687347066,
+              1.238831053247105
+            ],
+            "seed_heights": [
+              1.180806279182434,
+              1.1689742803573608,
+              1.166973352432251,
+              1.1744024753570557,
+              1.1880279779434204
+            ]
+          },
+          "0|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": false,
+            "observed_height": 17.73863983154297,
+            "predicted_height": 29.5,
+            "prediction_interval_95": [
+              29.32675606933974,
+              29.67324393066026
+            ],
+            "seed_heights": [
+              17.73863983154297,
+              17.73863983154297,
+              17.73863983154297,
+              17.73863983154297,
+              17.73863983154297
+            ]
+          },
+          "0|cross-fitted": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0444025993347168,
+            "predicted_height": 1.0495963096618652,
+            "prediction_interval_95": [
+              1.016456970930675,
+              1.0827356483930555
+            ],
+            "seed_heights": [
+              1.0444025993347168,
+              1.0444025993347168,
+              1.0444025993347168,
+              1.0444025993347168,
+              1.0444025993347168
+            ]
+          },
+          "0|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.02959406375885,
+            "predicted_height": 1.0419880151748657,
+            "prediction_interval_95": [
+              1.0142416785663446,
+              1.0697343517833868
+            ],
+            "seed_heights": [
+              1.02959406375885,
+              1.02959406375885,
+              1.02959406375885,
+              1.02959406375885,
+              1.02959406375885
+            ]
+          },
+          "0|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.038272738456726,
+            "predicted_height": 1.0619182586669922,
+            "prediction_interval_95": [
+              1.0239288071529844,
+              1.099907710181
+            ],
+            "seed_heights": [
+              1.038272738456726,
+              1.038272738456726,
+              1.038272738456726,
+              1.038272738456726,
+              1.038272738456726
+            ]
+          },
+          "0|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0746514797210693,
+            "predicted_height": 1.0967488288879395,
+            "prediction_interval_95": [
+              1.054497841651054,
+              1.138999816124825
+            ],
+            "seed_heights": [
+              1.0746514797210693,
+              1.0746514797210693,
+              1.0746514797210693,
+              1.0746514797210693,
+              1.0746514797210693
+            ]
+          },
+          "1|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 18.90903205871582,
+            "predicted_height": 20.919021987915038,
+            "prediction_interval_95": [
+              4.3864969827816545,
+              37.451546993048424
+            ],
+            "seed_heights": [
+              19.446258544921875,
+              18.32651138305664,
+              18.647201538085938,
+              18.875173568725586,
+              19.250015258789062
+            ]
+          },
+          "1|cross-fitted": {
+            "converged": [
+              false,
+              true,
+              true,
+              true,
+              false
+            ],
+            "covered": true,
+            "observed_height": 1.2403788328170777,
+            "predicted_height": 1.2335794687271118,
+            "prediction_interval_95": [
+              1.1014962688958074,
+              1.3656626685584161
+            ],
+            "seed_heights": [
+              1.2152029275894165,
+              1.2566990852355957,
+              1.2611514329910278,
+              1.2075386047363281,
+              1.26130211353302
+            ]
+          },
+          "1|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0247402667999268,
+            "predicted_height": 1.038305687904358,
+            "prediction_interval_95": [
+              1.0053745173217756,
+              1.0712368584869403
+            ],
+            "seed_heights": [
+              1.0244883298873901,
+              1.0222289562225342,
+              1.0264519453048706,
+              1.025233507156372,
+              1.0252985954284668
+            ]
+          },
+          "1|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0176799297332764,
+            "predicted_height": 1.0289419889450073,
+            "prediction_interval_95": [
+              0.9954243332322162,
+              1.0624596446577985
+            ],
+            "seed_heights": [
+              1.0176329612731934,
+              1.0123132467269897,
+              1.014131784439087,
+              1.0214345455169678,
+              1.022887110710144
+            ]
+          },
+          "1|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.3055692911148071,
+            "predicted_height": 1.3173193216323853,
+            "prediction_interval_95": [
+              1.2510341671120921,
+              1.3836044761526785
+            ],
+            "seed_heights": [
+              1.3117139339447021,
+              1.293799877166748,
+              1.2861809730529785,
+              1.2966774702072144,
+              1.3394742012023926
+            ]
+          },
+          "2|bias-corrected": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 21.764572143554688,
+            "predicted_height": 22.426486587524415,
+            "prediction_interval_95": [
+              4.430865908469109,
+              40.42210726657972
+            ],
+            "seed_heights": [
+              21.809185028076172,
+              19.38761329650879,
+              20.02777862548828,
+              20.35617446899414,
+              27.242109298706055
+            ]
+          },
+          "2|cross-fitted": {
+            "converged": [
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.7764509439468383,
+            "predicted_height": 1.766949725151062,
+            "prediction_interval_95": [
+              1.438483741820702,
+              2.095415708481422
+            ],
+            "seed_heights": [
+              1.6351416110992432,
+              1.801783561706543,
+              1.8393797874450684,
+              1.8192753791809082,
+              1.7866743803024292
+            ]
+          },
+          "2|ensemble": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.0479514598846436,
+            "predicted_height": 1.0637470483779907,
+            "prediction_interval_95": [
+              1.0158699377627196,
+              1.1116241589932618
+            ],
+            "seed_heights": [
+              1.0385370254516602,
+              1.0376250743865967,
+              1.0476021766662598,
+              1.0505411624908447,
+              1.0654518604278564
+            ]
+          },
+          "2|hard-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.020464038848877,
+            "predicted_height": 1.0293208837509156,
+            "prediction_interval_95": [
+              0.9878674732941142,
+              1.070774294207717
+            ],
+            "seed_heights": [
+              1.0206835269927979,
+              1.0125352144241333,
+              1.011185646057129,
+              1.0210962295532227,
+              1.036819577217102
+            ]
+          },
+          "2|soft-min": {
+            "converged": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "covered": true,
+            "observed_height": 1.6779851198196412,
+            "predicted_height": 1.706940770149231,
+            "prediction_interval_95": [
+              1.58834319735822,
+              1.8255383429402419
+            ],
+            "seed_heights": [
+              1.675027847290039,
+              1.6510913372039795,
+              1.6465274095535278,
+              1.6589528322219849,
+              1.7583261728286743
+            ]
+          }
+        },
+        "errors": {
+          "cross_model_error_correlation": 0.9253737620164698,
+          "mean_optimal_children": 2.3263187041395543,
+          "n_children": 57784,
+          "n_parents": 14446,
+          "prediction_error_A_mean": 0.6359845399856567,
+          "prediction_error_A_sd": 2.2045552730560303,
+          "prediction_error_B_mean": 0.46474355459213257,
+          "prediction_error_B_sd": 2.2271578311920166,
+          "true_child_variation_sd": 0.9865997433662415
+        }
+      }
+    }
+  },
+  "prediction_artifact_sha256": "1ad3b4d3f550a92c7b14a8f99588b43a8422c0d50d835cba022d2ff7e393e2c9",
+  "study": "Noise equilibrium validation",
+  "verdicts": {
+    "2x2x2": {
+      "all_prediction_intervals_cover": true,
+      "convergence_by_sigma": {
+        "0.0": true,
+        "0.25": true,
+        "0.5": true,
+        "1.0": true,
+        "2.0": true
+      },
+      "coverage_by_sigma": {
+        "0.0": true,
+        "0.25": true,
+        "0.5": true,
+        "1.0": true,
+        "2.0": true
+      },
+      "hard_min_heights": [
+        1.0061596632003784,
+        1.004595685005188,
+        1.0030807256698608,
+        1.001425838470459,
+        1.0013798952102662
+      ],
+      "monotonic_nonincreasing": true,
+      "primary_branching": 9,
+      "verdict": "NOT REJECTED"
+    },
+    "8-puzzle": {
+      "all_prediction_intervals_cover": true,
+      "convergence_by_sigma": {
+        "0.0": true,
+        "0.25": true,
+        "0.5": true,
+        "1.0": true,
+        "2.0": true
+      },
+      "coverage_by_sigma": {
+        "0.0": true,
+        "0.25": true,
+        "0.5": true,
+        "1.0": true,
+        "2.0": true
+      },
+      "hard_min_heights": [
+        1.038272738456726,
+        1.0291796922683716,
+        1.0232187271118165,
+        1.0176799297332764,
+        1.020464038848877
+      ],
+      "monotonic_nonincreasing": false,
+      "primary_branching": 4,
+      "verdict": "REJECTED"
+    }
+  }
+}

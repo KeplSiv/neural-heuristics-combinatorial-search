@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Generated checkpoints and large tables
+davi/runs/*.npz
+davi/runs2_*/
+davi/runs3_*/
+davi/runs4_*/
+davi/runs5_*/
+davi/runs_exit/
+davi/runs_p15/
+davi/runs_harden/*.npz
+davi/runs_harden/STOP
+davi/noise_equilibrium_results/cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+davi/runs/STOP
+
+# Generated report assets
+davi/noise_equilibrium_results/*.docx
+davi/noise_equilibrium_results/*.png
+!davi/noise_equilibrium_results/preregistration.json
+!davi/noise_equilibrium_results/predictions_before_heldout.json
+!davi/noise_equilibrium_results/results.json
